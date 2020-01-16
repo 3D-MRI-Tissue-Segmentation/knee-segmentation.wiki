@@ -1,1 +1,1 @@
-- [ ] 16/01/2020 : 2D image toy data generator complete - Joe
+- [x] 16/01/2020 : 2D image toy data generator complete - Joe
