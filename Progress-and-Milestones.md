@@ -1,1 +1,1 @@
-- [ ] @Joearrowsmith 16/01/2020 : 2D image toy data generator complete
+- [ ] 16/01/2020 : 2D image toy data generator complete - Joe
